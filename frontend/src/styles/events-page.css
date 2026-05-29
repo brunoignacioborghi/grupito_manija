@@ -1,0 +1,85 @@
+.events-page {
+  min-height: 100vh;
+  background: black;
+  color: white;
+  padding: 140px 80px;
+}
+
+.events-page h1 {
+  font-size: 54px;
+  margin-bottom: 50px;
+}
+
+.events-topbar {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 50px;
+}
+
+.events-topbar input {
+  flex: 1;
+
+  background: #111;
+
+  border: 1px solid #222;
+
+  color: white;
+
+  padding: 18px;
+
+  border-radius: 12px;
+
+  font-size: 16px;
+}
+
+.events-topbar button {
+  background: #4F2F94;
+
+  color: white;
+
+  border: none;
+
+  padding: 18px 30px;
+
+  border-radius: 12px;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.events-topbar button:hover {
+  background: #6840c0;
+}
+
+.events-list {
+  display: flex;
+  flex-direction: column;
+
+  gap: 50px;
+
+  align-items: center;
+}
+
+.events-page-card {
+  width: 100%;
+
+  display: flex;
+  justify-content: center;
+}
+
+.events-page-card {
+  animation: smoothAppear 0.4s ease;
+}
+
+@keyframes smoothAppear {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

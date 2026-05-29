@@ -1,0 +1,93 @@
+.event-card {
+  width: 720px;
+
+  background-color: #111;
+
+  border-radius: 24px;
+
+  overflow: hidden;
+
+  transition: 0.3s;
+
+  border: 1px solid #222;
+}
+
+.event-card:hover {
+  transform: translateY(-10px);
+}
+
+.event-card img {
+  width: 100%;
+  height: 420px;
+
+  object-fit: cover;
+}
+
+.event-info {
+  padding: 30px;
+  color: white;
+}
+
+.event-info h2 {
+  margin-bottom: 15px;
+  font-size: 42px;
+}
+
+.event-info p {
+  color: #4F2F94;
+  margin-bottom: 10px;
+
+  font-size: 18px;
+}
+
+.event-info span {
+  display: block;
+
+  margin-bottom: 30px;
+
+  color: #cfcfcf;
+
+  font-size: 18px;
+}
+
+.event-info button {
+  width: 100%;
+
+  height: 55px;
+
+  border: none;
+
+  background-color: #4F2F94;
+
+  color: white;
+
+  border-radius: 14px;
+
+  cursor: pointer;
+
+  font-weight: bold;
+
+  font-size: 16px;
+
+  transition: 0.3s;
+}
+
+.event-info button:hover {
+  background: #6840c0;
+}
+
+.event-card {
+  animation: fadeCard 0.45s ease;
+}
+
+@keyframes fadeCard {
+  from {
+    opacity: 0;
+    transform: translateY(25px) scale(0.97);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
